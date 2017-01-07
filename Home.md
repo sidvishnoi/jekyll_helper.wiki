@@ -4,10 +4,10 @@ Jekyll helper lets you manage large [Jekyll](https://jekyllrb.com/) websites eas
 
 ### Where now?
 
-[Setting Up]()
+[Setting Up](https://github.com/sidvishnoi/jekyll_helper/wiki/Setting-Up)
 
-[Options]()
+[Options](https://github.com/sidvishnoi/jekyll_helper/wiki/Options)
 
-[Tips]()
+[Tips](https://github.com/sidvishnoi/jekyll_helper/wiki/Tips)
 
-[Contribute]()
+[Contribute](#)
